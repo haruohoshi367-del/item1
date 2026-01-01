@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AutoMosaic AI",
+  "description": "Google Gemini APIを使用して、画像内の顔を自動検出し、プライバシー保護のためのモザイク処理を瞬時に適用するアプリケーションです。",
+  "requestFramePermissions": []
+}
